@@ -1,5 +1,6 @@
 [![GoDoc](https://pkg.go.dev/badge/github.com/ygrebnov/metrics-prometheus)](https://pkg.go.dev/github.com/ygrebnov/metrics-prometheus)
 [![Build Status](https://github.com/ygrebnov/metrics-prometheus/actions/workflows/build.yml/badge.svg)](https://github.com/ygrebnov/metrics-prometheus/actions/workflows/build.yml)
+[![codecov](https://codecov.io/gh/ygrebnov/metrics-prometheus/graph/badge.svg?token=N4T1HP9WHS)](https://codecov.io/gh/ygrebnov/metrics-prometheus)
 [![Go Report Card](https://goreportcard.com/badge/github.com/ygrebnov/metrics-prometheus)](https://goreportcard.com/report/github.com/ygrebnov/metrics-prometheus)
 
 `metrics-prometheus` is a Prometheus backend for [`github.com/ygrebnov/metrics`](https://github.com/ygrebnov/metrics).`metrics-prometheus` provides a production-ready implementation of the `metrics.Provider` interface using the [Prometheus Go client library](https://github.com/prometheus/client_golang).  
